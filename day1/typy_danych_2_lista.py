@@ -99,4 +99,5 @@ print(lista2)  # [4, 5, 6, 6, 7, 8, 9]
 # python nie ma tablic
 
 tablice = [[1, 2], [3, 4]]
-print(tablice) # [[1, 2], [3, 4]]
+print(tablice)  # [[1, 2], [3, 4]]
+# numpy - biblioteka do pracy z tablicami/macierzami
