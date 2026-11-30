@@ -117,3 +117,9 @@ print("Imie:", imie, sep="_ _")  # Imie:_ _Radek
 print("Radek", end="--")
 print("Tomek")  # Radek--Tomek
 print("Kolejna linia")  # Kolejna linia
+
+starszy = "Witaj %s"  # %s - str
+print(starszy % imie)  # %s -> imie, Witaj Radek
+
+# zabraniam uzywać
+print("Witaj {}".format("Radek"))  # Witaj Radek
