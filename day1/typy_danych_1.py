@@ -109,4 +109,22 @@ print(49 * "-")
 print(not True)  # False
 print(not False)  # True
 
+a = 6
+b = 9
 
+print(f"Porównanie {a} > {b} = {a > b}")
+print(f"Porównanie {a} < {b} = {a < b}")
+print(f"Porównanie {a} >= {b} = {a >= b}")
+print(f"Porównanie {a} <= {b} = {a <= b}")
+# enable ligatures
+# Porównanie 6 > 9 = False
+# Porównanie 6 < 9 = True
+# Porównanie 6 >= 9 = False
+# Porównanie 6 <= 9 = True
+
+print(f"Porównanie {a <= b = }")  # Porównanie a <= b = True
+print(f"{a=}")  # a=6
+print(f"a={a}")  # a=6
+
+print(f"Porównanie {a} == {b} = {a == b}")  # czy róWne, Porównanie 6 == 9 = False
+print(f"Porównanie {a} != {b} = {a != b}")  # czy róŻne, Porównanie 6 != 9 = True
