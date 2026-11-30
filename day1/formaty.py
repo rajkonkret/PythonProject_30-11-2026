@@ -48,4 +48,7 @@ print(f"Nasza duża liczba: {liczba:_}")  # Nasza duża liczba: 890_123_543_678_
 print(f"Nasza duża liczba: {liczba:_}".replace("_", " "))  # Nasza duża liczba: 890 123 543 678 098
 print(f"Nasza duża liczba: {liczba:_}".replace("_", "."))  # Nasza duża liczba: 890.123.543.678.098
 
-
+# liczba = 1500000000000
+liczba = 1_500_000_000_000
+print(type(liczba))  # <class 'int'>
+print(liczba)  # 1500000000000
