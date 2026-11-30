@@ -1,3 +1,5 @@
+from time import process_time
+
 tekst = "Witaj Świecie"
 
 print(tekst)
@@ -60,3 +62,8 @@ print(tekst.removesuffix("Świecie"))  # "Witaj "
 # strip() - usunięcie białych znaków, spacje z przodu i z tyłu
 print(tekst.removesuffix("Świecie").strip())  # "Witaj"
 
+encode_s = tekst.encode("utf-8")
+print(encode_s)  # b'Witaj \xc5\x9awiecie'
+print(type(encode_s))  # <class 'bytes'>
+print(encode_s.decode('utf-8'))  # Witaj Świecie
+# \xc5\x9a - kod "Ś" w unicode, szesnatkowo
