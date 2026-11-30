@@ -42,3 +42,10 @@ print(lista[-2])  # Aneta
 # ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
 #     0         1       2         3       4        5        6        7
 #     -8        -7      -6        -5      -4       -3       -2       -1
+
+# slicowanie - fragment
+print(lista[0:3])  # [start:stop], ['Piotr', 'Tomek', 'Radek'] -> 012
+print(lista[:3])  # ['Piotr', 'Tomek', 'Radek']
+
+print(lista[2:])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia'], z ostatnim włącznie
+print(lista[2:7])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta'] bez ostatniego
