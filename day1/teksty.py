@@ -45,3 +45,14 @@ print(tekst.index("e"))  # index numer 9, pierwszy z lewej
 
 print(tekst.index("w"))  # index 7
 print(tekst.lower().count("w"))  # wystepuje 2 razy
+
+# Witaj Świecie
+# 0123456789... indeks, numerowanie od zera
+
+print(tekst.count("j", 0, 4))  # wystepuj 0 razy, z prawej nie bierze pod uwage -> 0123
+print(tekst.count("j", 5, 9))  # wystepuj 0 razy, z prawej nie bierze pod uwage -> 5678
+
+print(tekst.count("a", 3, 4))  # wystepuje 1 raz
+
+print(tekst.removeprefix("Witaj"))  # " Świecie"
+print(tekst.removesuffix("Świecie"))  # "Witaj "
