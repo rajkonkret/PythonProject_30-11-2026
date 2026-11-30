@@ -75,3 +75,38 @@ print(bool("0"))  # True
 
 print(None)  # null, stan nieokreślony, nie wiem
 print(bool(None))  # False
+
+# operacje logiczne
+print(49 * "-")
+
+# and - i
+print(True and True)
+print(True and False)
+print(False and True)
+print(False and False)
+
+# -------------------------------------------------
+# True
+# False
+# False
+# False
+print(49 * "-")
+
+# or - lub
+print(True or True)
+print(True or False)
+print(False or True)
+print(False or False)
+# -------------------------------------------------
+# True
+# True
+# True
+# False
+
+print(49 * "-")
+# not - negacja
+
+print(not True)  # False
+print(not False)  # True
+
+
