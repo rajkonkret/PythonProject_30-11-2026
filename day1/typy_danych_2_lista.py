@@ -31,3 +31,14 @@ print(len(lista))  # 8
 
 # wyświetlić po indeksie
 
+print(lista[1])  # Tomek
+print(lista[6])  # Aneta
+
+# print(lista[10])  # IndexError: list index out of range
+
+print(lista[len(lista) - 1])  # Gosia
+print(lista[-1])  # Gosia
+print(lista[-2])  # Aneta
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
+#     0         1       2         3       4        5        6        7
+#     -8        -7      -6        -5      -4       -3       -2       -1
