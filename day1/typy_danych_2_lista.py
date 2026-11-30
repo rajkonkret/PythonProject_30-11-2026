@@ -93,5 +93,10 @@ print(lista1 + lista2)  # [1, 2, 3, 4, 5, 6]
 lista1.append(list(range(5, 9)))  # jako lista w liście
 print(lista1)  # [1, 2, 3, [5, 6, 7, 8]]
 
-lista2.extend(list(range(6, 10))) # jako kolejny eleemnt listy
+lista2.extend(list(range(6, 10)))  # jako kolejny eleemnt listy
 print(lista2)  # [4, 5, 6, 6, 7, 8, 9]
+
+# python nie ma tablic
+
+tablice = [[1, 2], [3, 4]]
+print(tablice) # [[1, 2], [3, 4]]
