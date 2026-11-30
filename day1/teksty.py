@@ -111,6 +111,9 @@ print(print.__doc__)
 #   flush
 #     whether to forcibly flush the stream.
 
-print("Imie:", imie) # Imie: Radek
-print("Imie:", imie, sep="_ _") # Imie:_ _Radek
+print("Imie:", imie)  # Imie: Radek
+print("Imie:", imie, sep="_ _")  # Imie:_ _Radek
 
+print("Radek", end="--")
+print("Tomek")  # Radek--Tomek
+print("Kolejna linia")  # Kolejna linia
