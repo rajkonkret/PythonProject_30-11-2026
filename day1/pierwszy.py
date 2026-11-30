@@ -32,3 +32,12 @@ print("Radek")
 print("Radek")
 print("Radek")
 # ctrl d - powielanie linijek
+
+# type() - sprawdzanie typu
+print(type("Radek"))  # <class 'str'>, dane tekstowe
+
+print("38" + "90")  # 3890, konkatenacja, łączenie tekstów
+print("Radek" + "1")  # Radek1
+
+print(38 + 90)  # 128
+print(type(38))  # <class 'int'>, liczby całkowite
