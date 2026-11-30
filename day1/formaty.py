@@ -1,0 +1,32 @@
+user = "Tomek"  # str
+wiek = 51  # int
+liczba = 890123543678098  # int
+
+wersja = 3.9001
+print(type(wersja))  # <class 'float'>, zmiennoprzecinkowe
+
+print("Witaj %s, masz teraz %d lat." % (user, wiek))
+# Witaj Tomek, masz teraz 51 lat.
+# %s - str
+# %d - digit
+# print("Witaj %d, masz teraz %s lat." % (user, wiek))
+# TypeError: format argument 1: %d requires a real number, not str
+
+# f-string
+print(f"Witaj {user}, masz teraz {wiek} lat.")  # Witaj Tomek, masz teraz 51 lat.
+
+# %i - int, %f - float
+print("Używamy wersji Pythona %i" % 3)  # Używamy wersji Pythona 3
+print("Używamy wersji Pythona %f" % 3)  # Używamy wersji Pythona 3.000000
+print("Używamy wersji Pythona %.2f" % 3)  # Używamy wersji Pythona 3.00
+print("Używamy wersji Pythona %.1f" % 3)  # Używamy wersji Pythona 3.0
+print("Używamy wersji Pythona %.0f" % 3)  # Używamy wersji Pythona 3
+print("Używamy wersji Pythona %.f" % 3.9)  # Używamy wersji Pythona 4 - zaokrąglił
+
+x = 3.6789
+print(f"%.2f" % x)  # 3.68
+print(f"%.0f" % x)  # 4
+print(x)  # 3.6789
+
+y = round(x, 2)
+print(y)  # 3.68
