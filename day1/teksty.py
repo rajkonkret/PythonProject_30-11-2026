@@ -80,3 +80,10 @@ print("Mam na imię", imie, "\b.")  # Mam na imię Radek.
 # f-string - wstzrykiwanie zawartości zmiennej do tekstu
 tekst_format = f"Mam na imię {imie}."
 print(tekst_format)  # Mam na imię Radek.
+
+tekst_format = f"\tMam na imię {imie}.\n Lubię Pythona"
+print(tekst_format)
+# \t - tabulator
+# \n - nowa linia
+# "	 Mam na imię Radek.
+#  Lubię Pythona"
