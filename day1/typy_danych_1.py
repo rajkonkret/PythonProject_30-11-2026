@@ -1,4 +1,5 @@
 import sys
+from enum import Flag
 
 wiek = 47  # int
 rok = 2026  # int
@@ -54,5 +55,23 @@ print(sys.float_info)
 # 1, 0
 
 czy_znasz_pythona = True
-print(czy_znasz_pythona)
-print(type(czy_znasz_pythona))
+print(czy_znasz_pythona)  # True
+print(type(czy_znasz_pythona))  # <class 'bool'>, boolean, logiczny
+
+print(int(True))  # 1
+print(int(False))  # 0
+
+# bool()
+print(bool(1))  # True
+print(bool(0))  # False
+
+print(bool(100))  # True
+print(bool(-100))  # True
+
+print(bool("Radek"))  # True
+print(bool(""))  # False
+
+print(bool("0"))  # True
+
+print(None)  # null, stan nieokreślony, nie wiem
+print(bool(None))  # False
