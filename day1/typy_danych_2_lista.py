@@ -49,3 +49,8 @@ print(lista[:3])  # ['Piotr', 'Tomek', 'Radek']
 
 print(lista[2:])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia'], z ostatnim włącznie
 print(lista[2:7])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta'] bez ostatniego
+
+print(lista[2:10])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
+print(lista[15:20])  # []
+
+
