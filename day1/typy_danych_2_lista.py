@@ -53,4 +53,19 @@ print(lista[2:7])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta'] bez ostatnie
 print(lista[2:10])  # ['Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
 print(lista[15:20])  # []
 
+print(lista[:])
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
 
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
+#     0         1       2         3       4        5        6        7
+#     -8        -7      -6        -5      -4       -3       -2       -1
+
+print(lista[2:0])  # []
+print(lista[-2:0])  # [] -> [6:0]
+print(lista[0:-2])  # ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał']
+print(lista[-5:-2])  # ['Zenek', 'Dawid', 'Rafał']
+
+a = None
+b = None
+print(lista[a:b])  # [:]
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
