@@ -20,3 +20,28 @@ print(tekst_upper)
 # WITAJ ŚWIECIE
 # WITAJ ŚWIECIE
 # WITAJ ŚWIECIE
+
+# lower, title, capitalize
+print(tekst.lower())  # witaj świecie
+print(tekst.title())  # Witaj Świecie
+print(tekst.capitalize())  # Witaj świecie
+
+print(tekst)
+print(len(tekst))  # długosc 13
+
+# Witaj Świecie
+# 0123456789... indeks, numerowanie od zera
+
+print(tekst[1])
+print(tekst[3])
+print(tekst[7])
+# i
+# a
+# w
+
+print(tekst.index("a"))  # index 3
+print(tekst.count("e"))  # wystepuje 2 razy
+print(tekst.index("e"))  # index numer 9, pierwszy z lewej
+
+print(tekst.index("w"))  # index 7
+print(tekst.lower().count("w"))  # wystepuje 2 razy
