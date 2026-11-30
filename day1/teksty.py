@@ -67,3 +67,16 @@ print(encode_s)  # b'Witaj \xc5\x9awiecie'
 print(type(encode_s))  # <class 'bytes'>
 print(encode_s.decode('utf-8'))  # Witaj Świecie
 # \xc5\x9a - kod "Ś" w unicode, szesnatkowo
+
+imie = "Radek"
+
+# "Mam na imię ... ."
+print("Mam na imię " + str(imie) + ".")  # Mam na imię Radek.
+
+print("Mam na imię", imie, ".")  # Mam na imię Radek .
+print("Mam na imię", imie, "\b.")  # Mam na imię Radek.
+# \b - backspace
+
+# f-string - wstzrykiwanie zawartości zmiennej do tekstu
+tekst_format = f"Mam na imię {imie}."
+print(tekst_format)  # Mam na imię Radek.
