@@ -14,3 +14,39 @@ if odp:
 # test
 # test
 print("Dalsze instrukcje")
+
+# debugger - pozwala analizowac program linijka po linijce
+# pułapka - miejsce wstrzymania programu
+# odp = False
+if odp:
+    print("Brawo")
+    print("Brawo")
+    print("Brawo")
+    print("Brawo")
+    print("Brawo")
+    print("Brawo")
+    print("Brawo")
+
+print("Ciąg dalszy")
+
+odp = "Radek"
+print(bool(odp))
+if odp:
+    print("Działa")
+    # Działa
+
+if odp == "Radek":
+    print("Jestem Radek")
+else:
+    print("To nie jest Radek")
+# Jestem Radek
+
+odp = "Tomek"
+if odp == "Radek":
+    print("Jestem Radek")
+elif odp == "Tomek":
+    print("Jestem Tomek")
+else:
+    print("inny")
+# Jestem Tomek
+
