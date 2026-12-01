@@ -214,3 +214,14 @@ print(lista_copy)
 lista_copy.sort(reverse=True)
 print(lista_copy)
 # ['Zenek', 'Rafał', 'Piotr', 'Ola', 'Mirek', 'Karolina', 'Gosia', 'Dawid']
+
+tekst = 'Pyth on .'
+
+# [], list()
+
+lista1 = [tekst]
+print(lista1)  # ['Pyth on .']
+
+# rozpakowanie sekwencji
+lista2 = list(tekst)
+print(lista2)  # ['P', 'y', 't', 'h', ' ', 'o', 'n', ' ', '.']
