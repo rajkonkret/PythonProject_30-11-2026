@@ -118,4 +118,12 @@ lista.insert(1, "Ola")
 print(lista)
 # ['Piotr', 'Ola', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
 
+# sprawdzanie indeksu
+print(lista.index("Radek"))  # index 3
 
+# dopiasc element taki sam jak jest juz w liscie
+# sprawdzic numer indeksu
+lista.append("Radek")
+print(lista)
+# ['Piotr', 'Ola', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia', 'Radek']
+print(lista.index("Radek"))  # 3, pierwszy z lewej
