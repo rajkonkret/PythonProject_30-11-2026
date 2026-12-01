@@ -127,3 +127,17 @@ lista.append("Radek")
 print(lista)
 # ['Piotr', 'Ola', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia', 'Radek']
 print(lista.index("Radek"))  # 3, pierwszy z lewej
+
+# usunięcie elemntu z listy (pierwszy z lewej)
+lista.remove("Radek")
+print(lista)
+# ['Piotr', 'Ola', 'Tomek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia', 'Radek']
+
+# usunięcie po indeksie, zwraca co usunęło
+# pop()
+print(lista.pop(2))  # Tomek
+print(lista)
+# ['Piotr', 'Ola', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia', 'Radek']
+
+zmienna = lista.pop()  # usunie ostatni
+print(zmienna)  # Radek
