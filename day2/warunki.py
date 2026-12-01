@@ -133,36 +133,36 @@ print(f"Rabat wynosi: {rabat}")  # Rabat wynosi: 25
 # spam *= 1    spam = spam * 1
 # spam /= 1    spam = spam / 1
 # spam %= 1    spam = spam % 1
-punkty = 0
-odp = input("Jaki Król jest na banknocie 200 zł: ")
-if odp.strip().casefold() == "Zygmunt".casefold():
-    print("Odpowiedz prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
-else:
-    print("Bład!!!")
-
-print("Punkty:", punkty)
-
-odp = input("Jaka drużyna wyrała Mundial 2026: ")
-if odp.strip().casefold() == "Hiszpania".casefold():
-    print("Odpowiedz prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
-else:
-    print("Bład!!!")
-
-print("Punkty:", punkty)
-
-odp = input("JAkie miasto jest stolicą Polski: ")
-if odp.strip().casefold() == "Warszawa".casefold():
-    print("Odpowiedz prawidłowa")
-    # punkty = punkty + 1
-    punkty += 1
-else:
-    print("Bład!!!")
-
-print("Punkty:", punkty)
+# punkty = 0
+# odp = input("Jaki Król jest na banknocie 200 zł: ")
+# if odp.strip().casefold() == "Zygmunt".casefold():
+#     print("Odpowiedz prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Bład!!!")
+#
+# print("Punkty:", punkty)
+#
+# odp = input("Jaka drużyna wyrała Mundial 2026: ")
+# if odp.strip().casefold() == "Hiszpania".casefold():
+#     print("Odpowiedz prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Bład!!!")
+#
+# print("Punkty:", punkty)
+#
+# odp = input("JAkie miasto jest stolicą Polski: ")
+# if odp.strip().casefold() == "Warszawa".casefold():
+#     print("Odpowiedz prawidłowa")
+#     # punkty = punkty + 1
+#     punkty += 1
+# else:
+#     print("Bład!!!")
+#
+# print("Punkty:", punkty)
 # Jaki Król jest na banknocie 200 zł: Zygmunt
 # Odpowiedz prawidłowa
 # Punkty: 1
@@ -174,3 +174,26 @@ print("Punkty:", punkty)
 # Punkty: 3
 #
 # Process finished with exit code 0
+
+typ_systemu = 'email'
+error_level = "error"
+
+lista_b = []
+
+if typ_systemu == "console":
+    print("Stało się coś strasznego")
+elif typ_systemu == "email":
+    print("System email")
+
+    if error_level == "error":
+        lista_b.append("Krytyczny")
+    elif error_level == "medium":
+        lista_b.append("Ostrzeżenie")
+    else:
+        lista_b.append("Inny")
+else:
+    print("Inny")
+
+print(lista_b)
+# System email
+# ['Krytyczny']
