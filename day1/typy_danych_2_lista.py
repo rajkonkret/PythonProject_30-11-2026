@@ -225,3 +225,7 @@ print(lista1)  # ['Pyth on .']
 # rozpakowanie sekwencji
 lista2 = list(tekst)
 print(lista2)  # ['P', 'y', 't', 'h', ' ', 'o', 'n', ' ', '.']
+
+krotka = tuple(lista_copy)
+print(krotka)
+# ('Zenek', 'Rafał', 'Piotr', 'Ola', 'Mirek', 'Karolina', 'Gosia', 'Dawid')
