@@ -187,4 +187,22 @@ print(liczby[4])  # 567
 print(liczby[-4])  # 12.34
 print(liczby)  # [54, 999, 12.34, 666, 567, 999]
 
+liczby.sort()
+print(liczby)
+# [12.34, 54, 567, 666, 999, 999]
 
+# dodac do listy str i posortowac
+liczby.append("A")
+print(liczby)  # [12.34, 54, 567, 666, 999, 999, 'A']
+
+# liczby.sort() # TypeError: '<' not supported between instances of 'str' and 'int'
+
+print(ord("A"))  # kod ascii znaku A -> 65
+# print(ord("AB"))  # TypeError: ord() expected a character, but string of length 2 found
+
+print(chr(65))  # A - wypisanie znaku o kodzie ascii
+
+print(lista_copy)
+lista_copy.sort()
+print(lista_copy)
+# ['Dawid', 'Gosia', 'Mirek', 'Ola', 'Piotr', 'Rafał', 'Zenek']
