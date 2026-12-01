@@ -50,3 +50,9 @@ else:
     print("inny")
 # Jestem Tomek
 
+odp = 0
+if odp:
+    print("True")
+else:
+    print("False -> Zero")
+# False -> Zero
