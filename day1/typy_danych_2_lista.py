@@ -101,3 +101,21 @@ print(lista2)  # [4, 5, 6, 6, 7, 8, 9]
 tablice = [[1, 2], [3, 4]]
 print(tablice)  # [[1, 2], [3, 4]]
 # numpy - biblioteka do pracy z tablicami/macierzami
+
+print(lista)
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Aneta', 'Gosia']
+
+# nadpisanie na wskazanym indeksie
+lista[6] = "Mirek"
+print(lista)
+# ['Piotr', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+
+# lista[:-2] = "Mirek"
+# print(lista) # ['M', 'i', 'r', 'e', 'k', 'Mirek', 'Gosia']
+
+# dopisanie elementu na wskazanym miejscu (indeksie)
+lista.insert(1, "Ola")
+print(lista)
+# ['Piotr', 'Ola', 'Tomek', 'Radek', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+
+
