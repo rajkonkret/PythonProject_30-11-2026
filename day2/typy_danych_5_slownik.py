@@ -62,3 +62,7 @@ dict_small = {'x': 20}
 dict_small.update([('y', 3), ("z", 6)])
 print(dict_small)
 # {'x': 20, 'y': 3, 'z': 6}
+
+# input() - wprowadzanie danych
+tekst = input("Podaj imię: ")
+print(tekst)
