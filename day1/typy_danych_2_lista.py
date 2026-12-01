@@ -141,3 +141,34 @@ print(lista)
 
 zmienna = lista.pop()  # usunie ostatni
 print(zmienna)  # Radek
+
+# typy prosty
+a = 1
+b = 3
+a = b
+print(f"{a=}, {b=}")  # a=3, b=3
+
+b = 9
+print(f"{a=}, {b=}")  # a=3, b=9
+
+# kolekcje
+
+lista2 = lista  # kopia adresu, referencja
+lista_copy = lista.copy()  # kopia elementów listy pod nowym adresem
+print(lista)
+print(lista2)
+print(lista_copy)
+# ['Piotr', 'Ola', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+# ['Piotr', 'Ola', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+# ['Piotr', 'Ola', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+
+lista.clear()  # usunie wszystkie elemnty z listy
+print(lista)  # []
+print(lista2)  # []
+print(lista_copy)
+# ['Piotr', 'Ola', 'Zenek', 'Dawid', 'Rafał', 'Mirek', 'Gosia']
+
+# id()
+print(id(lista))  # 1878109641344
+print(id(lista2))  # 1878109641344
+print(id(lista_copy))  # 1878111561152
