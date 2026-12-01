@@ -206,3 +206,11 @@ print(lista_copy)
 lista_copy.sort()
 print(lista_copy)
 # ['Dawid', 'Gosia', 'Mirek', 'Ola', 'Piotr', 'Rafał', 'Zenek']
+
+lista_copy.append("Karolina")
+print(lista_copy)
+# ['Dawid', 'Gosia', 'Mirek', 'Ola', 'Piotr', 'Rafał', 'Zenek', 'Karolina']
+
+lista_copy.sort(reverse=True)
+print(lista_copy)
+# ['Zenek', 'Rafał', 'Piotr', 'Ola', 'Mirek', 'Karolina', 'Gosia', 'Dawid']
