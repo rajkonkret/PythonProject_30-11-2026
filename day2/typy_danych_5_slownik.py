@@ -63,7 +63,7 @@ dict_small.update([('y', 3), ("z", 6)])
 print(dict_small)
 # {'x': 20, 'y': 3, 'z': 6}
 
-# input() - wprowadzanie danych
+# input() - wprowadzanie danych, zwraca str
 # tekst = input("Podaj imię: ")
 # print(tekst)
 # Podaj imię: Radek
@@ -71,3 +71,11 @@ print(dict_small)
 
 
 # napisac aplikację kalkulator
+# +
+a = float(input("podaj liczbę a: "))
+b = float(input("podaj liczbę b: "))
+print(float(a) + float(b))
+# podaj liczbę a: 6
+# podaj liczbę b: 2
+# 8.0
+
