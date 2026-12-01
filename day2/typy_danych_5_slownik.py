@@ -70,12 +70,24 @@ print(dict_small)
 # Radek
 
 
-# napisac aplikację kalkulator
-# +
-a = float(input("podaj liczbę a: "))
-b = float(input("podaj liczbę b: "))
-print(float(a) + float(b))
-# podaj liczbę a: 6
-# podaj liczbę b: 2
-# 8.0
+# # napisac aplikację kalkulator
+# # +
+# a = float(input("podaj liczbę a: "))
+# b = float(input("podaj liczbę b: "))
+# print(float(a) + float(b))
+# # podaj liczbę a: 6
+# # podaj liczbę b: 2
+# # 8.0
 
+# napisac słownik pol-ang
+pol_ang = {'pies': "dog", "kot": 'cat', "sowa": 'owl'}
+print("Słowka: ", pol_ang.keys())
+# Słowka:  dict_keys(['pies', 'kot', 'sowa'])
+
+odp = input("Podaj słowko do przetłumaczenia: ")
+
+print(f"""Tłuamczenie słowka: {odp.strip().casefold()}
+to: {pol_ang.get(odp.strip().casefold(), "nie ma")}""")
+# Podaj słowko do przetłumaczenia:  Kot
+# Tłuamczenie słowka:  Kot
+# to: cat
