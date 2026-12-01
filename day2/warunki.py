@@ -61,3 +61,30 @@ else:
 # jesli wynik wynosi 90 i wiecej -> Bardzo dobry
 # jesli od 60 do 89 -> egzamin zdany
 # jesli ponizej 60 -> niezdany
+
+# punkty = int(input("podaj liczbę punktów: "))
+#
+# if punkty >= 90:
+#     print("Bardzo dobry")
+# elif punkty >= 60:
+#     print("Egzamin zdany")
+# else:
+#     print("Niezdany")
+
+a = "Radek"
+# jesli długosc tekstu wieksza niz 3 to wypisz:
+# Długośc wynosi: ... i jest większa niz 3.
+
+# ctrl /
+if len(a) > 3:
+    print(f"Długosc wynosi: {len(a)} i jest większa od 3.")
+# Długosc wynosi: 5 i jest większa od 3.
+
+n = len(a)
+if n > 3:
+    print(f"Długosc wynosi: {n} i jest większa od 3.")
+# Długosc wynosi: 5 i jest większa od 3.
+
+# operator morsa, walrus operator
+if (n := len(a)) > 3:
+    print(f"Długosc wynosi: {n} i jest większa od 3.")
