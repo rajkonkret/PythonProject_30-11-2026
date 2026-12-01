@@ -64,5 +64,10 @@ print(dict_small)
 # {'x': 20, 'y': 3, 'z': 6}
 
 # input() - wprowadzanie danych
-tekst = input("Podaj imię: ")
-print(tekst)
+# tekst = input("Podaj imię: ")
+# print(tekst)
+# Podaj imię: Radek
+# Radek
+
+
+# napisac aplikację kalkulator
