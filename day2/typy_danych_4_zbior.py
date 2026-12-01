@@ -15,3 +15,19 @@ print(sortowanie)  # [11, 22, 33, 44, 55, 66, 777]
 zb2 = set()  # tylko i wyłacznie z apomocą słowka set()
 print(zb2)  # set()
 print(type(zb2))  # <class 'set'>
+
+# dodawanie do zbioru
+zbior.add(33)
+zbior.add(33)
+zbior.add(33)
+zbior.add(24)
+zbior.add(33)
+zbior.add(18)
+zbior.add(33)
+zbior.add(33)
+zbior.add(12)
+zbior.add(25)
+zbior.add(25)
+zbior.add(33)
+print(zbior)
+# {33, 66, 777, 11, 44, 12, 18, 22, 55, 24, 25}
