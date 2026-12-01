@@ -180,3 +180,11 @@ print(type(liczby))  # <class 'list'>
 # nadpisac 4 element
 # wyciagnac elementy od 1 do 3 włącznie
 # wypisac po indeksie dodatnim i ujemnym
+print(liczby)
+liczby[3] = 666
+print(liczby[0:3])  # [54, 999, 12.34]
+print(liczby[4])  # 567
+print(liczby[-4])  # 12.34
+print(liczby)  # [54, 999, 12.34, 666, 567, 999]
+
+
