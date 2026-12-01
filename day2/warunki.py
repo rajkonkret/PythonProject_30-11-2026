@@ -51,7 +51,7 @@ else:
 # Jestem Tomek
 
 odp = 0
-if odp:
+if odp:  # bool(odp) -> False
     print("True")
 else:
     print("False -> Zero")
