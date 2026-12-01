@@ -172,3 +172,11 @@ print(lista_copy)
 print(id(lista))  # 1878109641344
 print(id(lista2))  # 1878109641344
 print(id(lista_copy))  # 1878111561152
+
+liczby = [54, 999, 12.34, 34, 567, 999]
+print(type(liczby))  # <class 'list'>
+
+# wypisac liste
+# nadpisac 4 element
+# wyciagnac elementy od 1 do 3 włącznie
+# wypisac po indeksie dodatnim i ujemnym
