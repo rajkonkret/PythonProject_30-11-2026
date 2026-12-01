@@ -44,3 +44,39 @@ print(f"Zmienna: {zmienna}")
 print("Zmienna:", zmienna)
 # Zmienna: 66
 # Zmienna: 66
+
+zbior_2 = {667, 11, 44, 12.34, 18, 52, 667, 62}
+print(zbior_2)  # {18, 667, 52, 11, 44, 12.34, 62}
+
+# operacje na zbiorach
+
+# suma zbiorów, zwraca nowy zbiór
+print(zbior | zbior_2)  # {777, 11, 44, 12, 12.34, 18, 52, 22, 24, 25, 667, 62}
+print(zbior.union(zbior_2))  # {777, 11, 44, 12, 12.34, 18, 52, 22, 24, 25, 667, 62}
+
+# częśc wspólna zbiorów
+print(zbior & zbior_2)  # {18, 11, 44}
+print(zbior.intersection(zbior_2))  # {18, 11, 44}
+
+# różnica zbiorów
+print(zbior - zbior_2)  # {777, 12, 22, 24, 25}
+print(zbior.difference(zbior_2))  # {777, 12, 22, 24, 25}
+print(zbior_2.difference(zbior))  # {667, 52, 12.34, 62}
+
+# zmiana bazowego zbioru
+print(zbior.update(zbior_2))  # None - nie tworzy nowego zbioru
+print(zbior)  # {777, 11, 44, 12, 12.34, 18, 52, 22, 24, 25, 667, 62} zmiana oryginału
+
+# zamiana zbioru na krokte i liste
+krotka = tuple(zbior)
+lista = list(zbior)
+
+print(krotka)  # (777, 11, 44, 12, 12.34, 18, 52, 22, 24, 25, 667, 62)
+print(lista)  # [777, 11, 44, 12, 12.34, 18, 52, 22, 24, 25, 667, 62]
+
+# in - sprawdzenie czy dany element istnieje w kolekcji
+
+print(667 in lista)  # True
+print(667 in zbior)  # True
+print(667 in krotka)  # True
+print(567 in lista)  # False
