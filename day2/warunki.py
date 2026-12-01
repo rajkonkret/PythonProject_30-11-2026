@@ -56,3 +56,8 @@ if odp:  # bool(odp) -> False
 else:
     print("False -> Zero")
 # False -> Zero
+
+# pobieramy od uzytkownika lizbe od 0 do 100
+# jesli wynik wynosi 90 i wiecej -> Bardzo dobry
+# jesli od 60 do 89 -> egzamin zdany
+# jesli ponizej 60 -> niezdany
