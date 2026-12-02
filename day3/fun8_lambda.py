@@ -57,3 +57,13 @@ print(f"Zastosowanie map(): {list(map(lambda x: x * 2, lista))}")
 print(f"Zastosowanie map(): {list(map(lambda x: x * 4, lista))}")
 print(f"Zastosowanie map(): {list(map(lambda x: x * 5, lista))}")
 # Zastosowanie map(): [5, 10, 70, 120, 250, 335, 400, 500, 1000, 2500]
+
+
+# filtrowanie danych
+# filter()
+print(f"Zastosowanie filter(): {list(filter(lambda x: x < 5, lista))}")
+print(f"Zastosowanie filter(): {list(filter(lambda x: x < 100, lista))}")
+print(f"Zastosowanie filter(): {list(filter(lambda x: x > 50, lista))}")
+# Zastosowanie filter(): [1, 2]
+# Zastosowanie filter(): [1, 2, 14, 24, 50, 67, 80]
+# Zastosowanie filter(): [67, 80, 100, 200, 500]
