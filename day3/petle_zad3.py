@@ -18,3 +18,9 @@ licznik = 0
 while licznik < 10:
     licznik += 1
     print("Komunikat 3 !!!")
+
+my_list = [1, 5, 2, 3, 5, 4, 5, 5, 6, 5]
+
+while 5 in my_list:
+    my_list.remove(5)
+print(my_list)  # [1, 2, 3, 4, 6]
