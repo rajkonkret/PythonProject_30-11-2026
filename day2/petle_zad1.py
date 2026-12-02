@@ -65,3 +65,52 @@ for i in range(len(lista_wyl)):  # i jest indeksem
 
 for i in lista_wyl:  # pod i podstawi kolejne elementy
     print(i)
+
+print(50 * "-")
+
+lista_nazwy = ["Ala", "Tomek", "Zenek", 'Basia']
+
+for p in lista_nazwy:
+    print(p)
+# --------------------------------------------------
+# Ala
+# Tomek
+# Zenek
+# Basia
+
+# 0 Ala
+for p in lista_nazwy:
+    print(f"{lista_nazwy.index(p)}, {p}")
+# 0, Ala
+# 1, Tomek
+# 2, Zenek
+# 3, Basia
+
+for i in range(len(lista_nazwy)):
+    print(f"{i}, {lista_nazwy[i]}")
+# 0, Ala
+# 1, Tomek
+# 2, Zenek
+# 3, Basia
+
+# enumerate() - numeruje elementy i zwraca numer i element kolekcji
+for i in enumerate(lista_nazwy):
+    print(i)
+# (0, 'Ala')
+# (1, 'Tomek')
+# (2, 'Zenek')
+# (3, 'Basia') -> 3, Basia
+
+for i, o in enumerate(lista_nazwy):
+    print(i, o, sep=", ")
+# 0, Ala
+# 1, Tomek
+# 2, Zenek
+# 3, Basia
+
+for i, o in enumerate(lista_nazwy, start=1):
+    print(i, o, sep=", ")
+# 1, Ala
+# 2, Tomek
+# 3, Zenek
+# 4, Basia
