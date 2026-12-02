@@ -41,12 +41,14 @@ products = [
     {"sku": 6, "exp_date": 'today', "price": 100},
 ]
 
-filename = 'records_discount.csv'
+# filename = 'records_discount.csv'
+filename = 'records_discount_semicolon.csv'
 list_column = [key for key in products[0]]
 
 with open(filename, "w", newline="") as csv_f:
     # csv_writer = csv.DictWriter(csv_f, fieldnames=list_column)
-    csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys())
+    # csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys())
+    csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys(), delimiter=";")
 
     csv_writer.writeheader()
     csv_writer.writerows(products)  # writerows - dla listy słowników
