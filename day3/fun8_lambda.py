@@ -75,4 +75,12 @@ print(f"Zastosowanie filter(): {list(filter(lambda x: 50 < x < 200, lista))}")
 # Zastosowanie filter(): [67, 80, 100]
 # Zastosowanie filter(): [67, 80, 100]
 
-reduce()
+# reduce(lambda x, y: x+y, [1, 2, 3, 4, 5]) calculates ((((1+2)+3)+4)+5)
+print(reduce(lambda x, y: x + y, [1, 2, 3, 4, 5]))  # 15
+print(reduce(lambda x, y: x * y, [1, 2, 3, 4, 5]))  # 120
+
+slowa = ["kot", "samochod", "pies", "dom"]
+# wynik = sorted(slowa)  # sortowanie wg alfabetu
+wynik = sorted(slowa, key=lambda x: len(x))  # sortowanie wg długosci słowa
+print(wynik)  # ['dom', 'kot', 'pies', 'samochod'] po alfabecie
+# ['kot', 'dom', 'pies', 'samochod'] po długosci
