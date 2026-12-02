@@ -2,6 +2,8 @@
 # skrócony zapis funkcji
 # lambda zawsze zwraca wynik - return
 # funkcja anonimowa
+from functools import reduce
+
 
 def odejmij(a, b):
     return a - b
@@ -67,3 +69,10 @@ print(f"Zastosowanie filter(): {list(filter(lambda x: x > 50, lista))}")
 # Zastosowanie filter(): [1, 2]
 # Zastosowanie filter(): [1, 2, 14, 24, 50, 67, 80]
 # Zastosowanie filter(): [67, 80, 100, 200, 500]
+print(f"Zastosowanie filter(): {list(filter(lambda x: x > 50 and x < 200, lista))}")
+print(f"Zastosowanie filter(): {list(filter(lambda x: 50 < x < 200, lista))}")
+
+# Zastosowanie filter(): [67, 80, 100]
+# Zastosowanie filter(): [67, 80, 100]
+
+reduce()
