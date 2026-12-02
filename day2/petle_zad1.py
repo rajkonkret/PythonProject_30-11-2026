@@ -123,3 +123,52 @@ for i in range(-10, 0, 2):  # (start, stop, krok)
 
 for i in range(10, 0, -1):
     print(i)
+
+lista_nazwy = ["Ala", "Tomek", "Zenek", 'Basia']
+# lista_nazwy = ["Ala", "Tomek", "Zenek", 'Basia', "Marta"]
+wiek = [24, 18, 34, 20]
+
+# Ala 24
+for i in range(len(lista_nazwy)):
+    print(f"{lista_nazwy[i]}, {wiek[i]}")
+    # dla różnych długości IndexError: list index out of range
+
+lista_nazwy = ["Ala", "Tomek", "Zenek", 'Basia', "Marta"]
+wiek = [24, 18, 34, 20]
+# zip() - łączy kolekcje
+for i in zip(lista_nazwy, wiek):
+    print(i)
+# ('Ala', 24)
+# ('Tomek', 18)
+# ('Zenek', 34)
+# ('Basia', 20)
+
+for o, w in zip(lista_nazwy, wiek):
+    # for o, w in zip(lista_nazwy, wiek, strict=True): # ValueError: zip() argument 2 is shorter than argument 1
+    print(o, w)
+# Ala 24
+# Tomek 18
+# Zenek 34
+# Basia 20
+
+# zip_longest()
+
+# 0 Ala 24
+for i in enumerate(zip(lista_nazwy, wiek)):
+    print(i)
+# (0, ('Ala', 24))
+# (1, ('Tomek', 18))
+# (2, ('Zenek', 34))
+# (3, ('Basia', 20)) -> a, b
+a, b = (3, ('Basia', 20))
+print(a, b)
+c, d = ('Basia', 20)
+print(c, d)
+a, (c, d) = (3, ('Basia', 20))
+
+for i, (w, o) in enumerate(zip(lista_nazwy, wiek)):
+    print(i, w, o)
+    # 0 Ala 24
+    # 1 Tomek 18
+    # 2 Zenek 34
+    # 3 Basia 20
