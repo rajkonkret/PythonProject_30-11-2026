@@ -43,3 +43,18 @@ print(lista3)  # [0, 2, 4, 6, 8]
 lista3 = [j for j in range(20) if j % 2 == 0]
 print(lista3)
 # [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+
+# przerobic lotto na pętle
+# wylosowane do nowej listy
+import random
+
+lista_kul = list(range(1, 50))  # od 1 do 49
+lista_wyl = []
+
+for _ in range(6):
+    kula = random.choice(lista_kul)
+    lista_kul.remove(kula)
+    print(kula)  # 11
+    lista_wyl.append(kula)
+
+print(lista_wyl)  # [36, 24, 45, 39, 29, 1]
