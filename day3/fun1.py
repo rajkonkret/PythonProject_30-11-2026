@@ -6,6 +6,7 @@ a = 6
 b = 8
 
 
+# funkcje niezwracjace wyniku
 # deklaracja funkcji
 def dodaj():
     print(a + b)
@@ -40,3 +41,6 @@ odejmij(b=9, a=87, c=45)  # 33
 odejmij(1, 2, c=89)  # -90
 
 # odejmij(c=90, 1, 2)  # SyntaxError: positional argument follows keyword argument
+
+# print(dodaj() + dodaj2(6, 9))
+# TypeError: unsupported operand type(s) for +: 'NoneType' and 'NoneType'
