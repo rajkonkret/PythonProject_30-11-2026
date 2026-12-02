@@ -41,3 +41,34 @@ products = [
     {"sku": 5, "exp_date": tomorrow, "price": 100},
     {"sku": 6, "exp_date": today, "price": 100},
 ]
+
+for i in products:
+    # print(i)  # {'sku': 1, 'exp_date': datetime.date(2026, 12, 2), 'price': 100}
+    # print(i['exp_date'])  # 2026-12-02
+
+    # if i['exp_date'] == today:
+    #     pass
+
+    if i['exp_date'] != today:
+        continue  # weż kolejny element  i rozpocznij pętle od początku
+
+    i['price'] *= 0.6
+
+    print(f"""
+Price for sku: {i['sku']}
+is now: {i['price']}
+""")
+# Price for sku: 1
+# is now: 60.0
+#
+#
+# Price for sku: 2
+# is now: 60.0
+#
+#
+# Price for sku: 4
+# is now: 60.0
+#
+#
+# Price for sku: 6
+# is now: 60.0
