@@ -16,3 +16,15 @@ print(today.day)  # 2
 print(today.isoweekday())  # 3
 # Return day of the week, where Monday == 0 ... Sunday == 6.
 print(today.weekday())  # 2
+
+# formatowanie dat
+print(today.strftime("%A"))  # Wednesday
+
+# 2/12/2026
+formated_date = datetime.now().strftime("%d/%m/%Y")
+print(formated_date.removeprefix("0"))  # 2/12/2026
+print(type(formated_date))  # <class 'str'>
+
+object_date = datetime.now().strptime("2/12/2026", "%d/%m/%Y")
+print(object_date)  # 2026-12-02 00:00:00
+print(type(object_date))  # <class 'datetime.datetime'>
