@@ -28,3 +28,7 @@ print(type(formated_date))  # <class 'str'>
 object_date = datetime.now().strptime("2/12/2026", "%d/%m/%Y")
 print(object_date)  # 2026-12-02 00:00:00
 print(type(object_date))  # <class 'datetime.datetime'>
+# days=0, seconds=0, microseconds=0,
+#                 milliseconds=0, minutes=0, hours=0, weeks=0
+tomorrow = today + timedelta(days=1)
+print(tomorrow)  # 2026-12-03
