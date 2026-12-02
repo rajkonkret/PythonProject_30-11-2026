@@ -31,3 +31,22 @@ with open(filename, "w", newline="") as csv_f:
 
     csv_writer.writeheader()
     csv_writer.writerow(dict_name)
+
+products = [
+    {"sku": 1, "exp_date": 'today', "price": 100},
+    {"sku": 2, "exp_date": 'today', "price": 100},
+    {"sku": 3, "exp_date": 'tomorrow', "price": 100},
+    {"sku": 4, "exp_date": 'today', "price": 100},
+    {"sku": 5, "exp_date": 'tomorrow', "price": 100},
+    {"sku": 6, "exp_date": 'today', "price": 100},
+]
+
+filename = 'records_discount.csv'
+list_column = [key for key in products[0]]
+
+with open(filename, "w", newline="") as csv_f:
+    # csv_writer = csv.DictWriter(csv_f, fieldnames=list_column)
+    csv_writer = csv.DictWriter(csv_f, fieldnames=products[0].keys())
+
+    csv_writer.writeheader()
+    csv_writer.writerows(products)  # writerows - dla listy słowników
