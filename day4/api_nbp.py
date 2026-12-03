@@ -35,6 +35,6 @@ print(data)
 # 'rates': [{'no': '235/A/NBP/2026', 'effectiveDate': '2026-12-03', 'mid': 4.8346}]}
 print(type(data))  # <class 'dict'>
 # nazwa waluty, kod, kurs
-print("Waluta:")
-print("Kod waluty:")
-print("Kurs:")
+print("Waluta:", data['currency'])  # Waluta: frank szwajcarski
+print("Kod waluty:", data['code'])  # Kod waluty: CHF
+print("Kurs:", data['rates'][0]['mid'])  # Kurs: 4.8346
