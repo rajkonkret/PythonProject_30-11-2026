@@ -19,6 +19,18 @@ class Human:
     def powitanie(self):
         print(f"Nazywam się: {self.imie}")  # cz1.imie
 
+    # napisac metode ruszaj()
+    # w zależności od płci
+    # Ruszyłem w drogę
+    # Ruszyłam w drogę
+
+    def ruszaj(self):
+
+        if self.plec == "m":
+            print("Ruszyłem w drogę")
+        else:
+            print("Ruzyłam w drogę")
+
     def __str__(self):
         return f"{self.imie=} {self.wiek=} {self.plec=}"
 
@@ -64,3 +76,14 @@ cz1.powitanie()
 cz2.powitanie()
 # Nazywam się: radek
 # Nazywam się: Anna
+
+cz1.ruszaj()
+cz2.ruszaj()
+# Ruszyłem w drogę
+# Ruzyłam w drogę
+
+lista = [cz1, cz2]
+for i in lista:
+    i.ruszaj()
+# Ruszyłem w drogę
+# Ruzyłam w drogę
