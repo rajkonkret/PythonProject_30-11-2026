@@ -29,8 +29,12 @@ print(response)  # <Response [200]>
 # 5xx - 500 Internal Server Error - po stronie serwera
 print(response.text)
 
-data = response.json() # zamiana na słownik
+data = response.json()  # zamiana na słownik
 print(data)
 # {'table': 'A', 'currency': 'frank szwajcarski', 'code': 'CHF',
 # 'rates': [{'no': '235/A/NBP/2026', 'effectiveDate': '2026-12-03', 'mid': 4.8346}]}
-print(type(data)) # <class 'dict'>
+print(type(data))  # <class 'dict'>
+# nazwa waluty, kod, kurs
+print("Waluta:")
+print("Kod waluty:")
+print("Kurs:")
