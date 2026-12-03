@@ -35,7 +35,7 @@ class Human:
     def wypisz_wiek(self):
         print(f"Mam {self.wiek} lat.")  # cz1.imie
 
-    def wypiz_wzrost(self):
+    def wypisz_wzrost(self):
         print(f"Mam  {self.wzrost} cm wzrostu.")  # cz1.imie
 
     def __str__(self):
@@ -63,10 +63,10 @@ cz2.ruszaj()
 # Ruzyłam w drogę
 
 cz1.wypisz_wiek()
-cz1.wypiz_wzrost()
+cz1.wypisz_wzrost()
 
 cz2.wypisz_wiek()
-cz2.wypiz_wzrost()
+cz2.wypisz_wzrost()
 # Mam 78 lat.
 # Mam  189 cm wzrostu.
 # Mam 45 lat.
