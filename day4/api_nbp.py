@@ -11,3 +11,26 @@
 # • PATCH – aktualizuje tylko wybrane pola istniejącego zasobu.
 # • DELETE – usuwa wskazany zasób.
 # https://github.com/public-apis/public-apis
+
+# klient http
+# niquests, httpx
+import requests
+
+# pip install requests
+
+url = "https://api.nbp.pl/api/exchangerates/rates/a/chf/"
+
+response = requests.get(url)
+print(response)  # <Response [200]>
+# https://pl.wikipedia.org/wiki/Kod_odpowiedzi_HTTP
+# 200 ok
+# 3xx - warningi, przekierowanie
+# 4xx - 404 brak strony, 400 Bad Request
+# 5xx - 500 Internal Server Error - po stronie serwera
+print(response.text)
+
+data = response.json() # zamiana na słownik
+print(data)
+# {'table': 'A', 'currency': 'frank szwajcarski', 'code': 'CHF',
+# 'rates': [{'no': '235/A/NBP/2026', 'effectiveDate': '2026-12-03', 'mid': 4.8346}]}
+print(type(data)) # <class 'dict'>

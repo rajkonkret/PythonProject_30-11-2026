@@ -1,0 +1,12 @@
+{
+  "table": "A",
+  "currency": "frank szwajcarski",
+  "code": "CHF",
+  "rates": [
+    {
+      "no": "235/A/NBP/2026",
+      "effectiveDate": "2026-12-03",
+      "mid": 4.8346
+    }
+  ]
+}
