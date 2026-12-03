@@ -12,10 +12,47 @@ class Human:
     # pass
     """Klasa Human opisująca człowieka w pythonie"""
 
+    imie = ""
+    wiek = None
+    plec = "k"
 
-print(Human.__doc__)
+    def __str__(self):
+        return f"{self.imie=} {self.wiek=} {self.plec=}"
+
+
+# print(Human.__doc__)
 # Klasa Human opisująca człowieka w pythonie
 # cd day4 - wejscie do katalogu
 # cd .. - wyjscie w góre
 # pydoc -b - serwer dokumentacji
 # pydoc -w kl1
+
+cz1 = Human()
+print(cz1)
+# <__main__.Human object at 0x000001E8ACA87380>
+# po dopisaniu __str__
+# self.imie='' self.wiek=None self.plec='k'
+
+print(cz1.imie)
+print(cz1.wiek)
+print(cz1.plec)
+
+cz1.imie = "radek"
+cz1.wiek = 38
+cz1.plec = "m"
+
+print(cz1.imie)
+print(cz1.wiek)
+print(cz1.plec)
+
+# obiekt odmiennej płci
+cz2 = Human()
+cz2.imie = "Anna"
+cz2.wiek = "34"
+
+print(cz2.imie)
+print(cz2.wiek)
+print(cz2.plec)
+# Anna
+# 34
+# k
