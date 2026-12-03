@@ -22,6 +22,14 @@ try:
     c.execute(query)
     conn.commit()
 
+    insert = "INSERT INTO developers (id,name,salary) VALUES (1,'Radek',13000);"
+    # c.execute(insert)
+    # conn.commit()
+
+    select = "SELECT * FROM developers;"
+    for row in c.execute(select):
+        print(row)  # (1, 'Radek', 13000.0)
+
 except sqlite3.Error as e:
     print("Bład:", e)
 finally:
