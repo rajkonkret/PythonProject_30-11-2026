@@ -39,3 +39,11 @@ new_user = User(name="Jan", age=30)
 session.add(new_user)
 session.commit()
 session.close()
+# e SELECT users.id AS users_id, users.name AS users_name, users.age AS users_age
+# FROM users
+users = session.query(User).all()
+
+for u in users:
+    print(u.name)
+# Jan
+# Jan
