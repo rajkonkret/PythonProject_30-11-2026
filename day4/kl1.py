@@ -16,6 +16,9 @@ class Human:
     wiek = None
     plec = "k"
 
+    def powitanie(self):
+        print(f"Nazywam się: {self.imie}")  # cz1.imie
+
     def __str__(self):
         return f"{self.imie=} {self.wiek=} {self.plec=}"
 
@@ -56,3 +59,8 @@ print(cz2.plec)
 # Anna
 # 34
 # k
+
+cz1.powitanie()
+cz2.powitanie()
+# Nazywam się: radek
+# Nazywam się: Anna
