@@ -32,7 +32,7 @@ class Kura(Ptak):
 
 class Orzel(Ptak):
     """
-    Klasa Orzel dziedziczy po kalsie Ptak
+    Klasa Orzel dziedziczy po klasie Ptak
     """
 
 
@@ -45,3 +45,8 @@ kur1.latam()  # Tu Kura Lecę z szybkością: 0
 kur2 = Kura("Kura zielononóżka")
 kur2.latam()
 # Tu Kura zielononóżka Ja nie latam
+
+or2 = Orzel("Bielik", 51)
+or2.latam()
+# Tu Kura zielononóżka Ja nie latam
+# Tu Bielik Lecę z szybkością: 51
