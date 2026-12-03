@@ -32,6 +32,12 @@ class Human:
             print("Ruzyłam w drogę")
 
     # dopisac metody wypisz_wiek(), wypisz_wzrost()
+    def wypisz_wiek(self):
+        print(f"Mam {self.wiek} lat.")  # cz1.imie
+
+    def wypiz_wzrost(self):
+        print(f"Mam  {self.wzrost} cm wzrostu.")  # cz1.imie
+
     def __str__(self):
         return f"{self.imie=} {self.wiek=} {self.plec=} {self.wzrost=}"
 
@@ -55,3 +61,13 @@ cz2.ruszaj()
 # self.imie='Anna' self.wiek=45 self.plec='k' self.wzrost=167
 # Nazywam się: Anna
 # Ruzyłam w drogę
+
+cz1.wypisz_wiek()
+cz1.wypiz_wzrost()
+
+cz2.wypisz_wiek()
+cz2.wypiz_wzrost()
+# Mam 78 lat.
+# Mam  189 cm wzrostu.
+# Mam 45 lat.
+# Mam  167 cm wzrostu.
