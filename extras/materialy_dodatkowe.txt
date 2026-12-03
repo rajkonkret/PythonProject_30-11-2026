@@ -119,3 +119,7 @@ spam %= 1    spam = spam % 1
 
 # pip freeze > requirements.txt
 # pip install -r .\requirements.txt
+
+# exe
+pip install pyinstaller
+pyinstaller --onefile --noconsole .\day4\okno1.py
