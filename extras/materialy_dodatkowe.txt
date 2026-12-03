@@ -123,3 +123,16 @@ spam %= 1    spam = spam % 1
 # exe
 pip install pyinstaller
 pyinstaller --onefile --noconsole .\day4\okno1.py
+
+Tak. Najczęściej używane pliki instrukcji dla agentów AI to:
+AGENTS.md — rekomendowany, neutralny format; projektowy standard dla wielu narzędzi AI.
+CLAUDE.md — instrukcje dla Claude Code.
+.github/copilot-instructions.md — instrukcje dla GitHub Copilot w VS Code i na GitHub.
+.cursor/rules/*.mdc — zasady Cursor AI.
+.cursorrules — starszy, nadal spotykany format Cursor.
+.windsurfrules — starszy format Windsurf.
+.windsurf/rules/*.md — aktualniejsze zasady Windsurf.
+.clinerules — instrukcje Cline.
+AGENT.md — starsza lub narzędziowo specyficzna nazwa.
+README.md — dokumentacja projektu, ale nie zastępuje instrukcji dla AI.
+.github/instructions/*.instructions.md — instrukcje Copilot przypisane do określonych typów lub ścieżek plików.
