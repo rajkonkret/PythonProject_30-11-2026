@@ -31,6 +31,7 @@ class Human:
         else:
             print("Ruzyłam w drogę")
 
+    # dopisac metody wypisz_wiek(), wypisz_wzrost()
     def __str__(self):
         return f"{self.imie=} {self.wiek=} {self.plec=} {self.wzrost=}"
 
@@ -39,3 +40,18 @@ class Human:
 # TypeError: Human.__init__() missing 3 required positional arguments: 'imie', 'wiek', and 'wzrost'
 
 cz1 = Human("Radek", 78, 189, "m")
+print(cz1)
+# self.imie='Radek' self.wiek=78 self.plec='m' self.wzrost=189
+
+cz1.powitanie()
+cz1.ruszaj()
+# Nazywam się: Radek
+# Ruszyłem w drogę
+
+cz2 = Human("Anna", 45, 167)
+print(cz2)
+cz2.powitanie()
+cz2.ruszaj()
+# self.imie='Anna' self.wiek=45 self.plec='k' self.wzrost=167
+# Nazywam się: Anna
+# Ruzyłam w drogę
