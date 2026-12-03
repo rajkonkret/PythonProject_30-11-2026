@@ -1,4 +1,8 @@
-class Ptak:
+from abc import ABC, abstractmethod
+
+
+# klasa abstrakcyjna - zawiera metody abstrakcyjne
+class Ptak(ABC):
     """
     Klasa Ptak opisująca ptaka w Pythonie
     """
@@ -15,6 +19,10 @@ class Ptak:
     def latam(self):
         print("Tu", self.gatunek, "Lecę z szybkością:", self.szybkosc)
 
+    @abstractmethod  # metoda abstrakcyjna
+    def wydaj_odglos(self):
+        pass
+
 
 class Kura(Ptak):
     """
@@ -29,18 +37,33 @@ class Kura(Ptak):
     def latam(self):
         print("Tu", self.gatunek, "Ja nie latam")
 
+    def wydaj_odglos(self):
+        print("Ko ko ko ko")
+
 
 class Orzel(Ptak):
     """
     Klasa Orzel dziedziczy po klasie Ptak
     """
 
+    def wydaj_odglos(self):
+        print("Kier kir kir kire")
 
-or1 = Ptak("Orzeł", 50)
-or1.latam()  # Tu Orzeł Lecę z szybkością: 50
 
-kur1 = Ptak("Kura", 0)
-kur1.latam()  # Tu Kura Lecę z szybkością: 0
+# TypeError: Can't instantiate abstract class Sowa without an implementation for abstract method 'wydaj_odglos'
+class Sowa(Ptak):
+    """
+    Klasa Sowa
+    """
+
+
+# nie mozna tworzyc obiektów klay Ptak
+# TypeError: Can't instantiate abstract class Ptak without an implementation for abstract method 'wydaj_odglos'
+# or1 = Ptak("Orzeł", 50)
+# or1.latam()  # Tu Orzeł Lecę z szybkością: 50
+#
+# kur1 = Ptak("Kura", 0)
+# kur1.latam()  # Tu Kura Lecę z szybkością: 0
 
 kur2 = Kura("Kura zielononóżka")
 kur2.latam()
@@ -50,3 +73,19 @@ or2 = Orzel("Bielik", 51)
 or2.latam()
 # Tu Kura zielononóżka Ja nie latam
 # Tu Bielik Lecę z szybkością: 51
+
+or2.wydaj_odglos()
+kur2.wydaj_odglos()
+# Kier kir kir kire
+# Ko ko ko ko
+
+# TypeError: Can't instantiate abstract class Sowa without an implementation for abstract method 'wydaj_odglos'
+# sowa = Sowa("Sowa", 23)
+
+# polimorfizm
+# obiekty różnych klas mają wspólne metody
+lista = [or2, kur2]
+for i in lista:
+    i.wydaj_odglos()
+# Kier kir kir kire
+# Ko ko ko ko
