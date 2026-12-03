@@ -30,6 +30,12 @@ class Kura(Ptak):
         print("Tu", self.gatunek, "Ja nie latam")
 
 
+class Orzel(Ptak):
+    """
+    Klasa Orzel dziedziczy po kalsie Ptak
+    """
+
+
 or1 = Ptak("Orzeł", 50)
 or1.latam()  # Tu Orzeł Lecę z szybkością: 50
 
