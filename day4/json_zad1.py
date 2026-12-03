@@ -21,3 +21,13 @@ print(person_dict)  # {'name': 'Radek', 'age': 40, 'czy_pali': None}
 with open('nasze_dany.json', "w") as f:
     json.dump(person_dict, f)
 # {"name": "Radek", "age": 40, "czy_pali": null}
+
+# https://docs.python.org/3.15/builtins/functions.html#open
+# beautify
+with open('nasze_dany_b.json', "w") as f:
+    json.dump(person_dict, f, indent=4)
+# {
+#     "name": "Radek",
+#     "age": 40,
+#     "czy_pali": null
+# }
