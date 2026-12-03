@@ -31,3 +31,6 @@ with open('nasze_dany_b.json', "w") as f:
 #     "age": 40,
 #     "czy_pali": null
 # }
+
+with open('nasze_dany_sort.json', "w") as f:
+    json.dump(person_dict, f, indent=4, sort_keys=True)
