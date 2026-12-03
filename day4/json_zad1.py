@@ -34,3 +34,31 @@ with open('nasze_dany_b.json', "w") as f:
 
 with open('nasze_dany_sort.json', "w") as f:
     json.dump(person_dict, f, indent=4, sort_keys=True)
+# {
+#     "age": 40,
+#     "czy_pali": null,
+#     "name": "Radek"
+# }
+
+# odczyt
+with open('nasze_dany_b.json', "r") as file:
+    data = json.load(file)
+
+print(data)  # {'name': 'Radek', 'age': 40, 'czy_pali': None}
+print(type(data))  # <class 'dict'>
+
+# zamiana słownika na json (tekst)
+json_text = json.dumps(data)
+print(json_text)
+print(type(json_text))
+# {"name": "Radek", "age": 40, "czy_pali": null}
+# <class 'str'>
+
+# zamiana jsona na słownik
+dict_json = json.loads(json_text)
+print(type(dict_json))
+print(dict_json)  # <class 'dict'>
+# {'name': 'Radek', 'age': 40, 'czy_pali': None}
+
+print("Imię pacjenta:", dict_json['name'])  # Imię pacjenta: Radek
+print("Imię pacjenta:", dict_json.get('name'))  # Imię pacjenta: Radek
