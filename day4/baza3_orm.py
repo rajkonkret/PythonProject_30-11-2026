@@ -30,3 +30,12 @@ Base.metadata.create_all(engine)
 # 	age INTEGER,
 # 	PRIMARY KEY (id)
 # )
+
+Session = sessionmaker(bind=engine)
+session = Session()
+
+new_user = User(name="Jan", age=30)
+#  INSERT INTO users (name, age) VALUES (?, ?) ->  ('Jan', 30)
+session.add(new_user)
+session.commit()
+session.close()
